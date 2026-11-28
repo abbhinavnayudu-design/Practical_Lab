@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment Management</title>
+</head>
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to City Care Hospital</h2>
+            <p>We provide quality healthcare services for everyone.</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Hospital Services</h2>
+
+            <article>
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency medical service.</p>
+            </article>
+
+            <article>
+                <h3>Cardiology</h3>
+                <p>heart care treatment.</p>
+            </article>
+
+            <article>
+                <h3>General Medicine</h3>
+                <p>General health checkups and treatments.</p>
+            </article>
+        </section>
+
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Vishnu Kumar</h3>
+                <p>Cardiologist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Sharma</h3>
+                <p>General Physician</p>
+            </article>
+        </section>
+
+        <section id="appointment">
+            <h2>Book a Patient Appointment</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Patient Name:</label>
+                <input type="text" id="name" name="name"
+                       required minlength="3">
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       required>
+
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{10}"
+                       title="Enter a 10-digit phone number"
+                       required>
+
+                <br><br>
+
+                <label for="date">Appointment Date:</label>
+                <input type="date" id="date" name="date"
+                       required>
+
+                <br><br>
+
+                <label for="department">Select Department:</label>
+                <select id="department" name="department" required>
+                    <option value="">Choose Department</option>
+                    <option value="cardiology">Cardiology</option>
+                    <option value="general">General Medicine</option>
+                    <option value="emergency">Emergency Care</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Other Information:</label>
+                <textarea id="message" name="message"
+                          rows="4"></textarea>
+
+                <br><br>
+
+                <button type="submit">Appointment Booking</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Phone:9999999999</p>
+        <p>Contact: klhospital@gmail.com</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f7ce;
+}
+
+
+header {
+    background-color: #8043f0;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+.heading {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.heading h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+.restaurant-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h2 {
+    margin: 12px;
+    color: #333;
+}
+
+.card p {
+    margin: 10px;
+    color: #666;
+}
+
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+   
+    text-align: center;
+    
+}
+
+
+@media (min-width: 600px) {
+    .restaurant-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (min-width: 900px) {
+    .restaurant-section {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+

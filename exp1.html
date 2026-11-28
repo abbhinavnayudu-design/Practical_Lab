@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Activity Portal</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: #abe0e8;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: rgb(224, 216, 78);
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section, article, aside {
+            background-color: rgb(225, 235, 244);
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        form {
+            background-color: rgb(219, 190, 190);
+            padding: 20px;
+        }
+
+        input, select, textarea {
+            margin: 8px 0;
+            padding: 8px;
+        }
+
+        footer {
+            background-color: rgb(235, 181, 216);
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+  
+    <header>
+        <h1>Student Activity Management Portal</h1>
+        <p>Explore and Participate in University Events</p>
+    </header>
+
+   
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#activities">Activities</a>
+        <a href="#register">Register</a>
+    </nav>
+
+   
+    <main>
+
+        <section id="home">
+            <h2>Welcome Students!</h2>
+            <p>
+                Welcome to our KLuniversity activity portal.
+                Here students can view events and register
+                for different activities.
+            </p>
+        </section>
+
+        
+        <section id="events" >
+            <h2>Upcoming Events</h2>
+
+            <article>
+                <h3>Technical Fest</h3>
+                <p>Date: 19th November 2026</p>
+                <p>Explore technology and participate in competitions.</p>
+            </article>
+
+            <article>
+                <h3>Sports Meet</h3>
+                <p>Date: 19th November 2026</p>
+                <p>Participate in different sports activities.</p>
+            </article>
+
+            <article>
+                <h3>Cultural Fest</h3>
+                <p>Date: 2 December 2026</p>
+                <p>Enjoy music, dance, cultural performances and other programms.</p>
+            </article>
+        </section>
+
+      
+        <section id="activities">
+            <h2>University Activities</h2>
+
+            <article>
+                <h3>Music Club</h3>
+                <p>Join the music club and show your talent.</p>
+            </article>
+
+            <article>
+                <h3>Photography Club</h3>
+                <p>Explore photography and creative skills.</p>
+            </article>
+
+             <article>
+                <h3>Sports Club</h3>
+                <p>Present your athletic skills.</p>
+            </article>
+        </section>
+
+     
+        <aside>
+            <h2>Important Notice</h2>
+            <p>Every students should register before the event date.</p>
+        </aside>
+
+    
+        <section id="register">
+            <h2>Student Registration Form</h2>
+
+            <form>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="roll">Roll Number:</label><br>
+                <input type="text" id="roll" name="roll" required>
+                <br><br>
+
+                <label for="branch">Select Branch:</label><br>
+                <select id="branch" name="branch">
+                    <option value="">Select Branch</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="MECH">Mechanical</option>
+                </select>
+                <br><br>
+
+                <p>Gender:</p>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <br><br>
+
+                <p>Select Activities:</p>
+
+                <input type="checkbox" id="sports" name="activity" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="activity" value="Music">
+                <label for="music">Music</label>
+
+                <input type="checkbox" id="dance" name="activity" value="Dance">
+                <label for="dance">Dance</label>
+
+                <br><br>
+
+                <label for="message">Why do you want to participate?</label>
+                <br>
+
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Register">
+
+                <input type="reset" value="Clear">
+
+            </form>
+        </section>
+
+    </main>
+
+   
+    <footer>
+        <p>KL University Student Activity Portal</p>
+        <a href="https://www.kluniversity.in/">Contact: kluniversity.com</a>
+    </footer>
+
+</body>
+</html>
