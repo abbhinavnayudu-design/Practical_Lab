@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Campus Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header id="home">
+  <div class="logo"><span aria-hidden="true">GU</span> Greenfield University</div>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#clubs">Clubs</a></li>
+      <li><a href="#services">Services</a></li>
+    </ul>
+  </nav>
+  <button type="button" class="btn" id="themeToggle" aria-pressed="false">🌙 Dark mode</button>
+</header>
+
+<main id="main">
+  <section class="intro">
+    <h1>Smart Campus Dashboard</h1>
+    <p>Announcements, events, student activities and services in one place.</p>
+  </section>
+
+  <section class="dashboard" aria-label="Dashboard cards">
+    <div class="card-wrap" id="events">
+      <article class="card">
+        <div class="icon" aria-hidden="true">📅</div>
+        <h2>Campus Events</h2>
+        <ul>
+          <li>Tech Fest: 12 December</li>
+          <li>Career Fair: 18 December</li>
+          <li>Cultural Night: 22 December</li>
+        </ul>
+        <label class="pin"><input type="checkbox"> Pin this card</label>
+        <button type="button" class="btn">View events</button>
+      </article>
+    </div>
+
+    <div class="card-wrap" id="clubs">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎭</div>
+        <h2>Student Clubs <span class="badge open">Open</span></h2>
+        <ul>
+          <li>Coding Club</li>
+          <li>Robotics Society</li>
+          <li>Photography Circle</li>
+        </ul>
+        <label class="pin"><input type="checkbox"> Pin this card</label>
+        <button type="button" class="btn">Join a club</button>
+      </article>
+    </div>
+
+    <div class="card-wrap" id="announcements">
+      <article class="card">
+        <div class="icon" aria-hidden="true">📢</div>
+        <h2>Announcements <span class="badge urgent">Urgent</span></h2>
+        <ul>
+          <li>Exam registration closes 10 December</li>
+          <li>Library hours extended during exams</li>
+          <li>New shuttle timetable published</li>
+        </ul>
+        <label class="pin"><input type="checkbox"> Pin this card</label>
+        <button type="button" class="btn">Read all</button>
+      </article>
+    </div>
+
+    <div class="card-wrap" id="services">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🛠️</div>
+        <h2>Campus Services</h2>
+        <ul>
+          <li>Library</li>
+          <li>Health Centre</li>
+          <li>IT Help Desk</li>
+          <li>Transport</li>
+        </ul>
+        <label class="pin"><input type="checkbox"> Pin this card</label>
+        <button type="button" class="btn">Explore services</button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Greenfield University</footer>
+
+<script>
+  const root = document.documentElement;
+  const toggle = document.getElementById('themeToggle');
+
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    toggle.textContent = dark ? '☀️ Light mode' : '🌙 Dark mode';
+    toggle.setAttribute('aria-pressed', String(dark));
+  }
+
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(saved || (systemDark ? 'dark' : 'light'));
+
+  toggle.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+</script>
+</body>
+</html>

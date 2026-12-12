@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment Management</title>
+</head>
+<body>
+
+    <h2>Online Course Enrollment Management System</h2>
+
+    <label>Select Department:</label>
+
+    <select id="department" onchange="displayData()">
+        <option value="All">All Departments</option>
+        <option value="CSE">CSE</option>
+        <option value="IT">IT</option>
+        <option value="ECE">ECE</option>
+    </select>
+
+    <h3>Student Records</h3>
+    <div id="students"></div>
+
+    <h3>Student Names</h3>
+    <p id="names"></p>
+
+    <h3>JavaScript Enrollment Details</h3>
+    <p id="jsStudents"></p>
+
+    <p id="total"></p>
+
+    <script src="exp5.js"></script>
+
+</body>
+</html>
